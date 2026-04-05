@@ -1,8 +1,6 @@
 # ✦ Virtual Cosmos
 
-> A 2D proximity-based virtual space where users move around and chat only when they're close to each other — simulating real-world spatial interaction online.
-
-![Virtual Cosmos Preview](https://cosmos.video/v/5dvm-syhq-p15w/office)
+> A 2D proximity-based virtual space where users move around and chat only when they're close to each other — simulating real-world spatial interaction online
 
 ---
 
@@ -171,13 +169,3 @@ Server-side on every user:move event:
 - **Session persistence** — MongoDB stores join time, last position, connections
 
 ---
-
-## 📹 Demo
-
-[Link to demo video]
-
----
-
-## 📬 Submission
-
-Submitted to: https://forms.gle/GtkmYbjw4FVkrCzB8
